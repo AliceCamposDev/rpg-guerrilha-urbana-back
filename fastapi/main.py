@@ -33,7 +33,9 @@ app = FastAPI(
 
 app.add_middleware(
     CORSMiddleware,
-    allow_origins=["https://alicecamposdev.github.io/*","https://alicecamposdev.github.io"],
+    allow_origins=["https://alicecamposdev.github.io/*","https://alicecamposdev.github.io","http://localhost:8100",
+    "https://guerrilha-urbana.web.app",
+    "https://guerrilha-urbana.firebaseapp.com"],
     allow_methods=["*"],
     allow_headers=["*"],
 )
